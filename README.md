@@ -54,9 +54,6 @@ Client(1) -< Booking(many) >- (1) Venue
 - **Clients (5):** Lindiwe Mokoena, Mark Peterson, Ayanda Dlamini, Sipho Khumalo, Rachel Adams
 - **Venues (5):** Grand Hall (JHB), City Convention Centre (DBN), Riverside Pavilion (PTA), Coastal Conference Hall (Gqeberha), Mountain View Centre (CPT)
 - **Bookings (7):** `B00001`–`B00007` with various dates and attendee counts
-
-> **Note:** Two bookings (`B00007` and `B00005`) have an `EventEndDate` *before* their `EventStartDate`. Check whether that's intentional or a typo.
-
 ---
 
 ## Question 1 Solutions
@@ -166,10 +163,16 @@ Links equipment to warehouses and stores stock quantities.
 
 ## Solutions
 2.1 — Create database and tables
+
 2.2 Insert Sample data
+
 2.3 Add STOCK_ORDERED column
+
 2.4 Update stock ordered for E004 at W003
+
 2.5 Equipment with no availability costs
+
 2.6 Total available per equipment
+
 2.7 Warehouses with the maximum stock of E002
 
