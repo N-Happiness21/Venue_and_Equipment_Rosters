@@ -3,8 +3,9 @@
 
 SQL Server scripts for questions:
 
-- **Question 1** — Client / Venue / Booking management (ST10481997_DATA6222_ExamQ1)
+- **Question 1** — Client / Venue / Booking management 
 - **Question 2** — Equipment / Warehouse / Availability management
+  
 Each question creates its own database, tables, sample data, and answers the required query tasks.
 
 ---
