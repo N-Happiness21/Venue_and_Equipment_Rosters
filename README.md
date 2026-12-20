@@ -176,3 +176,6 @@ Links equipment to warehouses and stores stock quantities.
 
 2.7 Warehouses with the maximum stock of E002
 
+## Author
+
+**Ntokozo Happiness Tshabalala** 
